@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>주식 단타 매매 프로페셔널 가이드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-slate-700">
+
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-xl font-bold text-slate-900 flex items-center">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600 mr-2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <span>단타 매매 가이드</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10 font-semibold text-slate-600">
+                    <a href="#intro" class="nav-link">기초 다지기</a>
+                    <a href="#strategies" class="nav-link">핵심 전략</a>
+                    <a href="#risk" class="nav-link">위험 관리</a>
+                    <a href="#mindset" class="nav-link">마인드셋</a>
+                    <a href="#cases" class="nav-link">사례 분석</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <section id="welcome" class="text-center rounded-3xl gradient-bg py-20 px-6 mb-20">
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">주식 단타 매매, <br class="md:hidden"> 프로처럼 시작하기</h1>
+            <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                성공적인 트레이딩 여정을 위한 체계적인 학습 로드맵입니다. 단타 매매는 높은 수익률만큼 높은 위험을 동반합니다. <br>철저한 학습과 소액 실습을 통해 자신만의 원칙을 세우는 것이 무엇보다 중요합니다.
+            </p>
+        </section>
+
+        <section id="intro" class="mb-20 scroll-mt-24">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">기초 다지기: 모든 것의 시작</h2>
+                <p class="text-slate-500 mt-3 max-w-2xl mx-auto">단타 매매는 시장의 작은 변동성을 활용해 수익을 내는 초단기 매매 기법입니다. 성공을 위해선 기술적 분석과 빠른 판단력, 그리고 탄탄한 기본기 이해가 필수적입니다.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                    <h3 class="font-bold text-xl text-slate-900 mb-4">📈 핵심 용어 정리</h3>
+                    <ul class="space-y-3 text-slate-600">
+                        <li><strong>캔들차트:</strong> 시가, 고가, 저가, 종가를 봉 하나로 표현해 주가 흐름을 시각화합니다.</li>
+                        <li><strong>거래량:</strong> 주식 거래의 활발함. 주가 상승 시 거래량이 터지면 신뢰도가 높습니다.</li>
+                        <li><strong>이동평균선(이평선):</strong> 일정 기간 주가의 평균을 연결한 선으로 추세와 지지/저항을 파악합니다.</li>
+                        <li><strong>호가창:</strong> 실시간 매수/매도 주문 현황판으로, 수급의 힘겨루기를 보여줍니다.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                    <h3 class="font-bold text-xl text-slate-900 mb-4">🛠️ 준비물 체크리스트</h3>
+                     <ul class="space-y-3 text-slate-600">
+                        <li><strong>증권 계좌:</strong> 수수료가 저렴하고 HTS/MTS가 편리한 증권사를 선택하세요.</li>
+                        <li><strong>HTS/MTS:</strong> 빠른 주문과 차트 분석을 위한 필수 프로그램입니다.</li>
+                        <li><strong>소액의 투자금:</strong> 처음부터 큰 돈으로 시작은 금물. 잃어도 되는 돈으로 시작하세요.</li>
+                        <li><strong>학습하려는 의지:</strong> 시장은 끊임없이 변합니다. 꾸준한 공부와 복기가 성공의 열쇠입니다.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="strategies" class="mb-20 scroll-mt-24">
+            <div class="text-center mb-12">
+                 <h2 class="text-3xl md:text-4xl font-bold text-slate-900">핵심 매매 전략: 나만의 무기 찾기</h2>
+                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">자신의 성향과 시장 상황에 맞는 전략을 찾고 숙달하는 과정이 필요합니다. 가장 대표적인 두 가지 전략을 시각적인 차트와 함께 배워보세요.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <div class="flex justify-center border-b mb-8 space-x-4 md:space-x-8">
+                    <button id="breakout-btn" class="tab-btn active px-4 py-3 font-semibold text-lg text-slate-500">돌파 매매</button>
+                    <button id="pullback-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">눌림목 매매</button>
+                </div>
+                <div id="strategy-content">
+                    <div id="breakout-content">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">돌파(Breakout) 매매</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">주가가 중요한 저항선을 강한 거래량과 함께 뚫고 올라갈 때 추격 매수하는 공격적인 전략입니다. 성공 시 단기간에 큰 수익을 낼 수 있지만 거짓 돌파의 위험도 존재합니다.</p>
+                    </div>
+                    <div id="pullback-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">눌림목(Pullback) 매매</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">상승 추세 중인 주가가 일시적으로 조정을 받을 때 매수하여, 다시 상승 추세로 복귀할 때 수익을 내는 안정적인 전략입니다. 지지선과 이동평균선이 중요한 판단 기준이 됩니다.</p>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="strategyChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="risk" class="mb-20 scroll-mt-24">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">위험 관리: 생존이 수익보다 먼저다</h2>
+                <p class="text-slate-500 mt-3 max-w-2xl mx-auto">단타 고수와 하수의 가장 큰 차이는 '어떻게 잃지 않는가'에 있습니다. 손익비 개념을 이해하고 기계적인 손절 원칙을 세우는 것은 생존을 위한 필수 조건입니다.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg overflow-hidden">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="font-bold text-2xl text-slate-900 mb-6">손익비 계산기</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <label for="entryPrice" class="block text-sm font-medium text-slate-700 mb-1">진입 가격</label>
+                                <input type="number" id="entryPrice" value="10000" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 py-2.5">
+                            </div>
+                            <div>
+                                <label for="targetPrice" class="block text-sm font-medium text-slate-700 mb-1">목표 가격 (익절)</label>
+                                <input type="number" id="targetPrice" value="10500" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 py-2.5">
+                            </div>
+                            <div>
+                                <label for="stopLossPrice" class="block text-sm font-medium text-slate-700 mb-1">손절 가격</label>
+                                <input type="number" id="stopLossPrice" value="9800" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 py-2.5">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-lg">
+                        <div class="text-center">
+                            <h4 class="font-semibold text-lg text-slate-800">계산된 손익비</h4>
+                            <p id="rrRatioText" class="text-5xl font-bold text-blue-600 my-3">2.5 : 1</p>
+                            <p id="rrRatioMessage" class="text-sm text-slate-600 h-10">기대 수익이 손실 위험보다 2.5배 큽니다. 일반적으로 2:1 이상일 때 진입을 고려해볼 만합니다.</p>
+                        </div>
+                        <div class="chart-container h-48 max-h-56 mt-6">
+                             <canvas id="riskRewardChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mindset" class="mb-20 scroll-mt-24">
+             <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">실전 마인드셋: 심리가 기술을 지배한다</h2>
+                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">단타 매매는 90%가 심리 싸움입니다. 시장의 변동성 앞에서 탐욕과 공포를 다스리고 정해진 원칙을 지키는 기계적인 매매가 중요합니다.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-green-50/50 border border-green-200 p-8 rounded-xl">
+                    <h3 class="font-bold text-xl text-green-800 mb-4">DO (반드시 해야 할 것)</h3>
+                    <ul class="space-y-3 text-green-700">
+                        <li class="flex items-start"><span class="mr-3 mt-1">✅</span><span><strong>매매 원칙 수립:</strong> 진입, 익절, 손절에 대한 명확한 기준 세우기.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">✅</span><span><strong>매매 일지 작성:</strong> 모든 거래를 기록하고 복기하여 장단점 분석.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">✅</span><span><strong>소액으로 꾸준한 연습:</strong> 실전 감각을 익히고 원칙을 체화하는 과정.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">✅</span><span><strong>기계적인 손절:</strong> '혹시나' 하는 미련을 버리고 정해진 가격에 손절.</span></li>
+                    </ul>
+                </div>
+                 <div class="bg-red-50/50 border border-red-200 p-8 rounded-xl">
+                    <h3 class="font-bold text-xl text-red-800 mb-4">DON'T (절대 하지 말아야 할 것)</h3>
+                    <ul class="space-y-3 text-red-700">
+                        <li class="flex items-start"><span class="mr-3 mt-1">❌</span><span><strong>'뇌동매매':</strong> 뚜렷한 근거 없이 남을 따라 하거나 감정적으로 매매.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">❌</span><span><strong>'물타기':</strong> 손실 중인 종목에 추가 자금을 투입하여 평균 단가를 낮추는 행위.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">❌</span><span><strong>잦은 매매 (오버트레이딩):</strong> 중독처럼 계속 거래하며 수수료만 낭비.</span></li>
+                        <li class="flex items-start"><span class="mr-3 mt-1">❌</span><span><strong>성급한 수익 실현:</strong> 작은 수익에 만족하여 큰 추세를 놓치는 실수.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="cases" class="scroll-mt-24">
+             <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">성공/실패 사례 분석</h2>
+                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">이론 학습만큼 중요한 것이 실제 사례를 통해 배우는 것입니다. 성공과 실패 시나리오의 핵심적인 차이를 시각적 차트로 비교 분석해 보세요.</p>
+            </div>
+             <div class="bg-white p-8 rounded-xl shadow-lg">
+                <div class="flex justify-center border-b mb-8 space-x-4 md:space-x-8">
+                    <button id="success-case-btn" class="tab-btn active px-4 py-3 font-semibold text-lg text-slate-500">성공 사례</button>
+                    <button id="failure-case-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">실패 사례</button>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="chart-container">
+                        <canvas id="caseStudyChart"></canvas>
+                    </div>
+                    <div>
+                        <h3 id="case-title" class="font-bold text-3xl text-slate-900 mb-4">성공적인 거래의 프로필</h3>
+                        <p id="case-description" class="text-slate-600 leading-relaxed mb-6">성공적인 거래는 특정 기법 하나에만 의존하지 않습니다. 철저한 기술적 분석을 바탕으로, 시장 상황에 대한 이해가 뒷받침됩니다. 무엇보다 진입 전부터 명확한 리스크 관리 계획(손절선)을 세우고, 실제 상황에서 탐욕이나 공포에 흔들리지 않고 원칙을 지키는 심리적 안정감이 결정적인 역할을 합니다. 이 모든 요소가 조화를 이룰 때 꾸준한 수익이 가능해집니다.</p>
+                        <div id="case-takeaway" class="mt-4 bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
+                            <h4 class="font-semibold text-blue-800">핵심 교훈</h4>
+                            <p class="text-blue-700">수익은 기술, 리스크 관리, 심리가 조화롭게 결합될 때 따라오는 결과물이다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-800 text-white mt-24 py-10">
+        <div class="container mx-auto px-6 text-center text-slate-400">
+            <p class="font-bold text-lg text-white mb-2">투자는 신중하게!</p>
+            <p class="text-sm">본 가이드는 정보 제공을 목적으로 하며, 특정 종목의 매수/매도를 추천하지 않습니다. <br>모든 투자의 최종 책임은 투자자 본인에게 있습니다.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
