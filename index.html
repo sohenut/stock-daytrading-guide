@@ -20,9 +20,10 @@
                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600 mr-2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
                     <span>단타 매매 가이드</span>
                 </div>
-                <div class="hidden md:flex items-center space-x-10 font-semibold text-slate-600">
+                <div class="hidden md:flex items-center space-x-8 font-semibold text-slate-600">
                     <a href="#intro" class="nav-link">기초 다지기</a>
                     <a href="#strategies" class="nav-link">핵심 전략</a>
+                    <a href="#advanced-strategies" class="nav-link">고급 전략</a>
                     <a href="#risk" class="nav-link">위험 관리</a>
                     <a href="#mindset" class="nav-link">마인드셋</a>
                     <a href="#cases" class="nav-link">사례 분석</a>
@@ -65,16 +66,18 @@
                 </div>
             </div>
         </section>
-
+        
         <section id="strategies" class="mb-20 scroll-mt-24">
             <div class="text-center mb-12">
                  <h2 class="text-3xl md:text-4xl font-bold text-slate-900">핵심 매매 전략: 나만의 무기 찾기</h2>
-                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">자신의 성향과 시장 상황에 맞는 전략을 찾고 숙달하는 과정이 필요합니다. 가장 대표적인 두 가지 전략을 시각적인 차트와 함께 배워보세요.</p>
+                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">자신의 성향과 시장 상황에 맞는 전략을 찾고 숙달하는 과정이 필요합니다. 가장 대표적인 네 가지 전략을 시각적인 차트와 함께 배워보세요.</p>
             </div>
             <div class="bg-white p-8 rounded-xl shadow-lg">
-                <div class="flex justify-center border-b mb-8 space-x-4 md:space-x-8">
+                <div class="flex flex-wrap justify-center border-b mb-8 space-x-2 md:space-x-8">
                     <button id="breakout-btn" class="tab-btn active px-4 py-3 font-semibold text-lg text-slate-500">돌파 매매</button>
                     <button id="pullback-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">눌림목 매매</button>
+                    <button id="trend-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">추세추종 매매</button>
+                    <button id="reversion-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">역추세 매매</button>
                 </div>
                 <div id="strategy-content">
                     <div id="breakout-content">
@@ -85,9 +88,53 @@
                         <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">눌림목(Pullback) 매매</h3>
                         <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">상승 추세 중인 주가가 일시적으로 조정을 받을 때 매수하여, 다시 상승 추세로 복귀할 때 수익을 내는 안정적인 전략입니다. 지지선과 이동평균선이 중요한 판단 기준이 됩니다.</p>
                     </div>
+                    <div id="trend-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">추세추종(Trend Following) 매매</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">"추세는 당신의 친구"라는 격언처럼, 한번 형성된 상승/하락 추세가 한동안 이어진다고 보고 그 방향대로 투자하는 전략입니다. 이동평균선 정배열 시 매수하는 것이 대표적입니다.</p>
+                    </div>
+                    <div id="reversion-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">역추세(Mean Reversion) 매매</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">주가는 결국 평균으로 회귀하려는 성질이 있다는 원리를 이용합니다. 단기 급락으로 과매도 구간에 진입했을 때 매수하고, 단기 급등으로 과매수 구간에 진입했을 때 매도하는 전략입니다.</p>
+                    </div>
                 </div>
                 <div class="chart-container">
                     <canvas id="strategyChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="advanced-strategies" class="mb-20 scroll-mt-24">
+            <div class="text-center mb-12">
+                 <h2 class="text-3xl md:text-4xl font-bold text-slate-900">고급/특수 전략: 고위험 고수익의 세계</h2>
+                 <p class="text-slate-500 mt-3 max-w-2xl mx-auto">이 전략들은 높은 수익을 기대할 수 있지만, 그만큼 큰 위험과 빠른 판단을 요구합니다. 충분한 학습과 모의투자를 통해 경험을 쌓은 후 접근해야 합니다.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <div class="flex flex-wrap justify-center border-b mb-8 space-x-2 md:space-x-8">
+                    <button id="opening-price-btn" class="tab-btn active px-4 py-3 font-semibold text-lg text-slate-500">시초가 매매</button>
+                    <button id="closing-price-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">종가 베팅</button>
+                    <button id="upper-limit-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">상한가 따라잡기</button>
+                    <button id="falling-knife-btn" class="tab-btn px-4 py-3 font-semibold text-lg text-slate-500">낙주 매매</button>
+                </div>
+                <div id="advanced-strategy-content">
+                    <div id="opening-price-content">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">시초가 매매: 9시부터 10분간의 승부</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">장 시작 직후 거래량이 폭발하며 변동성이 가장 큰 시간대를 노리는 전략입니다. 전날의 강력한 호재나 수급이 시초가 갭 상승으로 이어질 때, 그 힘에 올라타는 방식입니다.</p>
+                    </div>
+                    <div id="closing-price-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">종가 베팅: 내일을 예측하는 투자</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">장 마감 동시호가(15:20~15:30)에 주식을 매수하여, 다음 날 아침 갭 상승 시 매도하여 수익을 내는 전략입니다. 당일의 수급과 다음 날의 호재를 예측하는 능력이 중요합니다.</p>
+                    </div>
+                    <div id="upper-limit-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">상한가 따라잡기(상따): 시장의 주도주를 잡는 기술</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">당일 가장 강한 종목이 상한가(+30%)에 도달할 때, 혹은 도달하기 직전에 매수하는 고수들의 영역입니다. 강력한 재료와 수급이 뒷받침되어야 하며, 실패 시 큰 손실로 이어질 수 있습니다.</p>
+                    </div>
+                    <div id="falling-knife-content" class="hidden">
+                        <h3 class="font-bold text-2xl mb-2 text-center text-slate-900">낙주 매매: 공포에 사서 환희에 판다</h3>
+                        <p class="text-slate-600 mb-6 text-center max-w-2xl mx-auto">특별한 악재 없이 주가가 단기적으로 급락했을 때, 기술적 반등(V자 반등)을 노리고 매수하는 전략입니다. 떨어지는 칼날을 잡는 것과 같아 높은 숙련도가 필요합니다.</p>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="advancedStrategyChart"></canvas>
                 </div>
             </div>
         </section>
